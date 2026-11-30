@@ -1,0 +1,19 @@
+[project]
+name = "netctrl"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "guysa-AMG", email = "guysa010@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "scapy>=2.8.0",
+]
+
+[project.scripts]
+netctrl = "netctrl:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
